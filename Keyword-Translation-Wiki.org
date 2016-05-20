@@ -28,5 +28,6 @@ Other
 |EN|SV|NO|FI|
 |payment methods|betalsätt|betalingsløsninger|maksutavat|
 |customer support|kundtjänst|kundeservice|asiakaspalvelu|
-|deposit|insättning|
+|deposit|insättning|||
+
 
